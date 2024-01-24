@@ -1,5 +1,5 @@
 # Diagrama de flujo
-![276694883-88f924cf-c8e7-4489-b2cf-295ac60b6c93](https://github.com/litsu987/Qui-vol-ser-milionari-/assets/58884041/86c21ef7-a008-4a60-aebf-0006e604bc4f)
+[![276694883-88f924cf-c8e7-4489-b2cf-295ac60b6c93](https://github.com/litsu987/Qui-vol-ser-milionari-/assets/58884041/86c21ef7-a008-4a60-aebf-0006e604bc4f)](https://cdn.discordapp.com/attachments/1197586297796169840/1197586766086029492/Login.drawio.png?ex=65bbce97&is=65a95997&hm=b0851fff6912b83a0aaa27a791e4c0dd938eceeabe80a9a1092c59b31012ec3d&)
 
 # Wireframe
 * ## Página inicial de el juego
