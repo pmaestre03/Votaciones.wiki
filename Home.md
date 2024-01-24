@@ -1,5 +1,9 @@
+
 # Diagrama de flujo
-https://cdn.discordapp.com/attachments/1197586297796169840/1197586766086029492/Login.drawio.png?ex=65bbce97&is=65a95997&hm=b0851fff6912b83a0aaa27a791e4c0dd938eceeabe80a9a1092c59b31012ec3d&
+![Diagrama de flujo](https://cdn.discordapp.com/attachments/1060288098916905041/1199786459465523261/DIagrama.drawio.png?ex=65c3cf36&is=65b15a36&hm=bfd81dfe83bedb6ff18b160388d8985c33e70c2994aaa2d659b77e61cc0c663a&)
+
+# Diagrama de Navegación
+![Base de Datos](https://media.discordapp.net/attachments/1197586297796169840/1197610536238583899/image.png?ex=65bbe4ba&is=65a96fba&hm=3f528ec9b35f8ab7d7da0c5bda7a3ca532e2468185e3629460d8e9bda0977c83&=&format=webp&quality=lossless)
 
 # Wireframe
 * ## Página inicial de el juego
