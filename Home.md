@@ -3,7 +3,7 @@
 ![Diagrama de flujo](https://cdn.discordapp.com/attachments/1060288098916905041/1199786459465523261/DIagrama.drawio.png?ex=65c3cf36&is=65b15a36&hm=bfd81dfe83bedb6ff18b160388d8985c33e70c2994aaa2d659b77e61cc0c663a&)
 
 # Diagrama de Navegación
-![Base de Datos](https://media.discordapp.net/attachments/1197586297796169840/1197610536238583899/image.png?ex=65bbe4ba&is=65a96fba&hm=3f528ec9b35f8ab7d7da0c5bda7a3ca532e2468185e3629460d8e9bda0977c83&=&format=webp&quality=lossless)
+![Base de Datos](https://cdn.discordapp.com/attachments/1197586297796169840/1197916948210667631/image.png?ex=65bd0218&is=65aa8d18&hm=380384a8157eceb6b4c7ad5499918b67d35542909fec738b9d1c733de02c1629&)
 
 # Wireframe
 * ## login.php
